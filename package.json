@@ -1,0 +1,16 @@
+
+{
+  "name": "hola-npm",
+  "version": "1.0.0",
+  "description": "Aplicación Hola Mundo con Node.js y NPM",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "author": "Christian González",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
